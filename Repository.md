@@ -26,3 +26,7 @@ Simply put, you just need to implement a series of interfaces as defined in `@ar
 `@arkntools/as-web-repo` provides a `request()` method, which is equivalent to the userscript's `GM_xmlhttpRequest()`. Please use it for cross-origin requests.
 
 After completion, bundle the code into a single JS ESM module file and publish it to NPM or any accessible URL, then it can be added and used.
+
+## Other details
+
+Asset Bundle list and files are cached to IndexedDB, and cached data will be used directly when no version updates are detected.

@@ -14,6 +14,14 @@ Taking "Arknights" as an example, users can add `@arkntools/as-web-repo-arknight
 
 Currently, I have only created this one repository. Maybe anyone will create repositories for other games in the future.
 
+## Available Repositories
+
+If you've created a resource repository for a game in this project, feel free to open an issue to let me know! I'll add it to the list.
+
+| Name      | URL or NPM                         | Homepage                                                                                 |
+| --------- | ---------------------------------- | ---------------------------------------------------------------------------------------- |
+| Arknights | `@arkntools/as-web-repo-arknights` | [Link](https://github.com/arkntools/packages/tree/master/packages/as-web-repo-arknights) |
+
 ## Development
 
 For development, please refer to:
